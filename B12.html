@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Bán Hàng</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            text-align: center; }
+        header { 
+            background-color: #333; 
+            color: white; 
+            padding: 1rem; }
+        header ul { 
+            padding: 0; 
+            list-style: none; }
+        header ul li { 
+            display: inline; 
+            margin: 0 10px; }
+        header a { 
+            color: white; 
+            text-decoration: none; }
+        .products { padding: 20px; }
+        .product-item { 
+            border: 1px solid #ccc; 
+            width: 30%; 
+            display: inline-block; 
+            margin: 10px; 
+            padding: 10px; }
+        .product-item img { 
+            max-width: 100%; 
+            height: auto; }
+        .price { 
+            color: red; 
+            font-weight: bold; }
+        button { 
+            background-color: #28a745; 
+            color: white; 
+            border: none; 
+            padding: 10px; 
+            cursor: pointer; }
+        footer { 
+            background-color: #333; 
+            color: white; 
+            padding: 10px; 
+            position: fixed; 
+            bottom: 0; 
+            width: 100%; }
+
+    </style>
+</head>
+<body>
+    <!-- Header/Menu -->
+    <header>
+        <h1>Cửa Hàng X</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Trang Chủ</a></li>
+                <li><a href="#">Sản Phẩm</a></li>
+                <li><a href="#">Liên Hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sản phẩm -->
+    <section class="products">
+        <h2>Sản Phẩm Nổi Bật</h2>
+        <div class="product-item">
+            <img src="https://tailocwedding.vn/wp-content/uploads/2022/11/ao-dai-tet-cho-be-00001.jpg" alt="Sản phẩm 1">
+            <h3>Sản phẩm A</h3>
+            <p class="price">300.000 VNĐ</p>
+            <button>Mua Ngay</button>
+        </div>
+        <div class="product-item">
+            <img src="https://img.vuahanghieu.com/unsafe/0x0/left/top/smart/filters:quality(90)/https://admin.vuahanghieu.com/upload/news/content/2025/12/ao-dai-cho-be-trai-4-jpg-1765947464-17122025115744.jpg" alt="Sản phẩm 2">
+            <h3>Sản phẩm B</h3>
+            <p class="price">250.000 VNĐ</p>
+            <button>Mua Ngay</button>
+        </div>
+        <div class="product-item">
+            <img src="https://img.vuahanghieu.com/unsafe/0x0/left/top/smart/filters:quality(90)/https://admin.vuahanghieu.com/upload/news/content/2025/12/ao-dai-cho-be-gai-12-jpg-1765942700-17122025103820.jpg" alt="Sản phẩm 2">
+            <h3>Sản phẩm C</h3>
+            <p class="price">220.000 VNĐ</p>
+            <button>Mua Ngay</button>
+        </div>
+        <div class="product-item">
+            <img src="https://img.vuahanghieu.com/unsafe/0x0/left/top/smart/filters:quality(90)/https://admin.vuahanghieu.com/upload/news/content/2025/12/ao-dai-cho-be-gai-14-jpg-1765949440-17122025123040.jpg" alt="Sản phẩm 2">
+            <h3>Sản phẩm D</h3>
+            <p class="price">200.000 VNĐ</p>
+            <button>Mua Ngay</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Cửa Hàng X. Liên hệ: 0973999949</p>
+    </footer>
+</body>
+</html>
